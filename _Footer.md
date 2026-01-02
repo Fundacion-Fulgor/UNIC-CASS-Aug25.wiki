@@ -11,3 +11,5 @@
 * [Recordings](https://ieee-cas.org/universalization-ic-design-cass-unic-cass/unic-cass-mentoring-session-recordings-presentations)
 
 * [CHAT-GPT IHP](https://chatgpt.com/g/g-sovooLd0V-ihp-open-pdk) All about the open PDK!
+
+<img width="885" height="849" alt="image" src="https://github.com/user-attachments/assets/e43589ae-4fb9-47ce-b6d3-7c9396e2c6bb" />
