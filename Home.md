@@ -4,7 +4,7 @@ In this repo you can find info about courses and data related to integrated circ
 
 ### Main Info
 1. [Main Info about IC Open-Source Design](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/1.-Main-Info-about-IC-Open%E2%80%90Source)
-2. UNIC-CAS files 
+2. [UNIC-CAS files](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/2.-UNIC%E2%80%90CAS-Files) 
 3. [Fulgor Meetings](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/3.Fulgor-Meetings)
 
 ### Workshops & Seminars
