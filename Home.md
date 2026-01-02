@@ -9,7 +9,7 @@ In this repo you can find info about courses and data related to integrated circ
 
 ### UNIC-CAS REPO
 
-* [How to install the Open-Source Tools]()
+* [How to install the Open-Source Tools](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/3.-Fp-How-to-install)
 
 
 ### Workshops & Seminars
