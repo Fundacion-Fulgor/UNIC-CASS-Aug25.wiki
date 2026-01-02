@@ -5,9 +5,9 @@ In this repo you can find info about courses and data related to integrated circ
 ### Main Info
 1. [Main Info about IC Open-Source Design](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/1.-Main-Info-about-IC-Open%E2%80%90Source)
 2. UNIC-CAS files 
-3. [Fulgor Meetings](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/2.Fulgor-Meetings)
+3. [Fulgor Meetings](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/3.Fulgor-Meetings)
 
 ### Workshops & Seminars
-1. [Workshop "Open Source IC Design (Analog Flow) - Jorge Marín  UCU/PUCV - Montevideo, Uruguay - Jul 2025" (by Leonardo Vazquez & Martín Doric)](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/3.-Workshop-UCU-2025)
-2. Seminar "Energy Harvesting - Carlos Silva - PUCP - Lima, Perú - Dec 2025" (by Leonardo Vazquez & Emiliano Marclé)
-3. Layout Workshop (soon!) by Iván Torres
+4. [Workshop "Open Source IC Design (Analog Flow) - Jorge Marín  UCU/PUCV - Montevideo, Uruguay - Jul 2025" (by Leonardo Vazquez & Martín Doric)](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/4.-Workshop-UCU-2025)
+5. Seminar "Energy Harvesting - Carlos Silva - PUCP - Lima, Perú - Dec 2025" (by Leonardo Vazquez & Emiliano Marclé)
+6. Layout Workshop (soon!) by Iván Torres
