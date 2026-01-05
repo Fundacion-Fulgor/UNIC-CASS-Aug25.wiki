@@ -7,7 +7,7 @@ In this repo you can find info about courses and data related to integrated circ
 2. [UNIC-CAS files](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/2.-UNIC%E2%80%90CAS-Files) 
 3. [Fulgor Meetings](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/3.%20Fulgor-Meetings)
 
-### UNIC-CAS REPO
+### Tutorials
 
 * [How to install the Open-Source Tools](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/3.-How-to-install)
 
