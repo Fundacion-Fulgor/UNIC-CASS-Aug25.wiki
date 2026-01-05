@@ -1,3 +1,3 @@
-# Supporting
-IEEE CAS Secretary: leonardo.vazquez@ieee.com
+# Support
+IEEE CAS Secretary: leonardo.vazquez@ieee.com  
 Technical Adviser: mateojosebuteler@gmail.com
