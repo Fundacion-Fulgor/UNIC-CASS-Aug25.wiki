@@ -164,5 +164,42 @@ Well done! The next step is **KLayout**!
 
 # KLayout
 
-First, we need to setting the environment for editing and drc+lvs performing: 
+First, we need to setting the environment for editing. Put the line in the terminal: 
 
+   ```bash
+   sudo chown -R designer /opt/pdks/ihp-sg13g2/
+   ```
+Next, open the Klayout Environment: 
+
+   ```bash
+    klayout -e &
+   ```
+
+Go to File/New Layout and set the _sg13g2 - IHP SiGe 130nm Techonology_. The top cell may be called "_inverter_" for this tutorial. Then press OK and save it as "inverter" in the same folder as the .sch one.
+
+
+
+
+<p align="center">
+<img width="405" height="313" alt="image" src="https://github.com/user-attachments/assets/3f2ad7dd-c3e7-4a46-8da9-a35cb2bfd46c" />
+</p>
+
+If you already had an .gds file, open it and go to File/Layout Properties to set the IHP-PDK.
+
+Before adding instances, go to File/Setup and change de background to the desired theme:
+
+<p align="center">
+<img width="417" height="328" alt="image" src="https://github.com/user-attachments/assets/c5d1d9b4-dcc7-4930-a852-e32b8982742f" />
+</p>
+
+Then go to libraries/SG13_dev IHP [..] to add the nmos and pmos instances:
+
+<p align="center">
+<img width="227" height="266" alt="image" src="https://github.com/user-attachments/assets/d1b6b83a-ce3f-4dfd-8128-61ae38c3c7c8" />
+</p>
+
+Then set the "Levels" up to 2 and press the Techonology Button (T one) to sg13g2 to see all the IHP-PDK layers. Also in the Layers tab you can hide the empty layers to see the current ones.
+
+<p align="center">
+<img width="453" height="372" alt="image" src="https://github.com/user-attachments/assets/4cc6807e-cae0-4613-a340-dd9a1f439667" />
+</p>
