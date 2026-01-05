@@ -8,6 +8,10 @@ Before performing any simulation, make sure you are working with the IHP-PDK:
 
 # XSchem
 
+1. Starting Page
+2. Inverter Symbol
+3. Inverter Testbench
+
 At the Environment Terminal, put the following line to open the XSchem Tool:
 
 
@@ -18,7 +22,7 @@ _If neglect "%", you can view the logs._
 
 Once its opened, the _start_page.sch_ is presented. (You can neglect this step and go to the Inverter Section)
 
-## Starting Page
+## 1. Starting Page
 
 <p align="center">
 <img width="553" height="441" alt="image" src="https://github.com/user-attachments/assets/cbb7de13-a7f4-4d40-bd7d-bcfdcf690009" />
@@ -47,7 +51,7 @@ To run the simulation you must:
 2. Click on Simulate.
 3. Click on the big arrow at the testbench to load the waves. 
 
-## Inverter
+## 2. Inverter Symbol
 
 First, we need to create an inverter symbol (without the testbench). So, once you have some exploring-experience, create a new schematic file with the "**+**" symbol or with _File-> Create New Window/Tab_ or with _Start new Xschem process_. Then, save the file in _home/designer_ or _home/designer/shared_.
 
@@ -89,6 +93,29 @@ For Layout-vs-Schematic Comparision and Verification (**LVS**), we must create a
 <img width="338" height="287" alt="image" src="https://github.com/user-attachments/assets/50c0a2d1-6fbe-42a5-9b85-5ae5fefbe023" />
 </p>
 
+## 2. Inverter Testbench
+
+Create a new schematic file with the name "tb_inverter.sch" and generate the testbench with the voltage sources (vsource.sym), the capacitive load (capa.sym) and all the nets (Tip: You can copy all the "tran_logic_not.sch" example, and pasting the "inverter.sym"). 
+
+To simulate, make sure you have the original Simulation Options: without the "_LVS netlist + Top level is a .subckt_" option and with the "_Use 'spiceprefix' attribute_". 
+
+To run the simulation you must:
+1. Click on the netlist tab for the testbench's netlist creation.
+2. Click on Simulate.
 
 
+<p align="center">
+<img width="1101" height="607" alt="image" src="https://github.com/user-attachments/assets/85bad102-d9be-42ec-bae3-93b734a75399" />
+</p>
 
+To ploting, you can use the monitor or add the plot line in the ngspice coding block to open another monitor window:
+
+   ```bash
+   plot v(in) v(out)
+   ```
+
+<p align="center">
+<img width="518" height="263" alt="image" src="https://github.com/user-attachments/assets/71da4649-729f-42be-8fba-36119ca9caea" />
+</p>
+
+Well done! The next step is **KLayout**!
