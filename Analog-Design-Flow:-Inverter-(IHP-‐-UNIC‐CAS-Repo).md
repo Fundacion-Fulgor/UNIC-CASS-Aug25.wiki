@@ -99,16 +99,43 @@ Create a new schematic file with the name "tb_inverter.sch" and generate the tes
 
 To simulate, make sure you have the original Simulation Options: without the "_LVS netlist + Top level is a .subckt_" option and with the "_Use 'spiceprefix' attribute_". 
 
+The ngspice lines for timing and DC simulations are:
+
+   ```bash
+   
+.param temp=27
+.control
+save all 
+tran 50p 20n
+meas tran tdelay TRIG v(in) VAl=0.9 FALl=1 TARG v(out) VAl=0.9 RISE=1
+write tran_logic_not.raw
+plot v(in) v(out)
+reset
+dc Vin 0 1.2 0.01
+setplot dc1
+plot v(in) v(out)
+.endc
+   ```
+To make a pulse you need to set the source:
+
+   ```bash
+   value = "PULSE({vdd} 0 0.0 1p 1p {Tclk/4} {Tclk/2}) DC 0 AC 0)"
+   ```
+Where "vdd" may be "1.2 V" and "Tclk=100 n".
+
+The model includes only the "mos_tt" corner!
+
+
 To run the simulation you must:
 1. Click on the netlist tab for the testbench's netlist creation.
 2. Click on Simulate.
 
 
 <p align="center">
-<img width="1101" height="607" alt="image" src="https://github.com/user-attachments/assets/85bad102-d9be-42ec-bae3-93b734a75399" />
+<img width="1341" height="771" alt="image" src="https://github.com/user-attachments/assets/fca261f7-441a-4e48-889e-bad494751c3b" />
 </p>
 
-To ploting, you can use the monitor or add the plot line in the ngspice coding block to open another monitor window:
+To time-ploting, you can use the monitor or add the plot line in the ngspice coding block to open another monitor window:
 
    ```bash
    plot v(in) v(out)
@@ -118,4 +145,24 @@ To ploting, you can use the monitor or add the plot line in the ngspice coding b
 <img width="518" height="263" alt="image" src="https://github.com/user-attachments/assets/71da4649-729f-42be-8fba-36119ca9caea" />
 </p>
 
+To perform an DC sweep you can reset the ngspice within the block and add:
+
+   ```bash
+   reset
+dc Vin 0 1.2 0.01
+setplot dc1
+plot v(in) v(out)
+   ```
+
+This is the classical VTC plot!
+
+<p align="center">
+<img width="346" height="273" alt="image" src="https://github.com/user-attachments/assets/ee66e41e-9e77-4d0d-bb60-386e26b92fdc" />
+</p>
+
 Well done! The next step is **KLayout**!
+
+# KLayout
+
+First, we need to setting the environment for editing and drc+lvs performing: 
+
