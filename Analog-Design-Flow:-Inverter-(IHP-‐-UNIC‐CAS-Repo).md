@@ -55,14 +55,40 @@ First, we need to create an inverter symbol (without the testbench). So, once yo
 <img width="376" height="255" alt="image" src="https://github.com/user-attachments/assets/b2bb9504-4f94-4b12-9918-0f97027136b6" />
 </p>
 
-For device inserting, press _"Ctrl"+"i"_ to open the _Insert Symbol_ Tool. Go to "/.../ihpsg13g2/libs.tech/sg13g2_pr" library and select the desired devices. For the inverter we only need one nmos and one pmos. Using the low-voltage ones ("_/sg13_lv_nmos.sym_" and "_/sg13_lv_pmos_"): 
+For device inserting, press _"Ctrl"+"i"_ to open the _Insert Symbol_ Tool. Go to "/.../ihpsg13g2/libs.tech/sg13g2_pr" library and select the desired devices. For the **inverter** we only need one **nmos** and one **pmos**. Using the low-voltage ones ("_/sg13_lv_nmos.sym_" and "_/sg13_lv_pmos_"): 
 
 <p align="center">
 <img width="363" height="204" alt="image" src="https://github.com/user-attachments/assets/a7a561a4-46c0-4d2c-9edd-940054f722ba" />
 </p>
 
-Then add the wires with "_w_" and the pins from the "_/../xschem_library/devices/iopin.sym_" to create an **Inverter**:
+Then add the **wires** with "_w_" and the **iopins** (input/output) from the "_/../xschem_library/devices/iopin.sym_" to create an **Inverter**:
 
 <p align="center">
-<img width="626" height="730" alt="image" src="https://github.com/user-attachments/assets/83f40e91-c99f-49f2-8f45-0aaf5a42f30e" />
+<img width="307" height="370" alt="image" src="https://github.com/user-attachments/assets/e83b24c8-b0a1-4b2b-9ee0-bb9bec429f4f" />
 </p>
+
+Then we need an schematic symbol for the inverter: Go to Symbol Tab/ Make Symbol From Schematic. This creates an .sym with the same .sch name: "inverter.sym" and within the same folder. Then Open it with a new tab:
+
+<p align="center">
+<img width="527" height="171" alt="image" src="https://github.com/user-attachments/assets/11018af6-b993-486d-b767-1131deea6af5" />
+</p>
+
+Use "G" and "Alt+G" to play with the resolution. Modificate the symbol in the way you like:
+
+<p align="center">
+<img width="317" height="214" alt="image" src="https://github.com/user-attachments/assets/32058faa-db6d-4528-9aab-4bc6175fd3af" />
+</p>
+
+Save it. We are ready for testbench creation.
+
+***
+
+For Layout-vs-Schematic Comparision and Verification (**LVS**), we must create an .spice to performing the comparision. First, go to the Options Tab and change the "Netlist format/ Symbol mode" to  "Spice netlist". Then, go to the Simulation Tab/ LVS and deselect the "_Use 'spiceprefix' attribute_" option and select the "_LVS netlist + Top level is a .subckt_". Then click on the Netlist Tab. This create an .spice file with the same .sch name: "_inverter.spice_" on the "home/designer/simulations" folder. You can modificate the .spice folder on Simulation Tab/ Set netlist dir. 
+
+<p align="center">
+<img width="338" height="287" alt="image" src="https://github.com/user-attachments/assets/50c0a2d1-6fbe-42a5-9b85-5ae5fefbe023" />
+</p>
+
+
+
+
