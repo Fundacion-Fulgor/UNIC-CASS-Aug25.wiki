@@ -275,8 +275,15 @@ This should be the result.
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/1aca3b25-d380-42eb-b720-e6dd1e08039a" />
 </p>
 
-The next step consists to build the bulk connection for the devices. For a PMOS a N plus contact is needed to move P carriers, and a P plus contact for the NMOS, in order to move N carriers. With that been said, the PMOS bluk connection is described as follows
+The next step consists to build the bulk connection for the devices. For a PMOS a N plus contact is needed to move P carriers, and a P plus contact for the NMOS, in order to move N carriers. With that been said, we start creating two width 0.16um Active stripes, and extending the N-Well for the PMOS bulk.
 
 
+<p align="center">
+<img width="275" height="425" alt="image" src="https://github.com/user-attachments/assets/56bf02ea-f15f-41e6-b573-337808604cb5" />
+</p>
 
+Use DRC to check the enclosures. At this point, the challenge is to keep the design as compact as possible with the help of DRC.
 
+<p align="center">
+<img width="640" height="425" alt="image" src="https://github.com/user-attachments/assets/88b5cc25-bfc7-436f-af04-7750bacc30e5" />
+</p>
