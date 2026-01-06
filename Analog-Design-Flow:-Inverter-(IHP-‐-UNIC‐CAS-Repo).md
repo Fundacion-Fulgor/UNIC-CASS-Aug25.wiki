@@ -287,3 +287,19 @@ Use DRC to check the enclosures. At this point, the challenge is to keep the des
 <p align="center">
 <img width="640" height="425" alt="image" src="https://github.com/user-attachments/assets/88b5cc25-bfc7-436f-af04-7750bacc30e5" />
 </p>
+
+Now we are ready to run LVS. Firstly, a reference netlist is needed for the comparison, this is already done in the simulation steps.
+
+<p align="center">
+<img width="500" height="275" alt="image" src="https://github.com/user-attachments/assets/8ab62cf1-075d-417f-9d00-d224e309b223" />
+</p>
+
+Once it's setup, click here and run.
+
+<p align="center">
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/fa3b9639-b361-4847-82e2-64bb25e7b10e" />
+</p>
+
+<p align="center">
+<img width="850" height="475" alt="image" src="https://github.com/user-attachments/assets/b66ecb16-18c1-49d4-8061-8f0610144f69" />
+</p>
