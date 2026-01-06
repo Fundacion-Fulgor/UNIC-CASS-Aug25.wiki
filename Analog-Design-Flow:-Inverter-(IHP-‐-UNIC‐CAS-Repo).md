@@ -204,7 +204,7 @@ Then set the "Levels" up to 2 and press the Techonology Button (T one) to sg13g2
 <img width="453" height="372" alt="image" src="https://github.com/user-attachments/assets/4cc6807e-cae0-4613-a340-dd9a1f439667" />
 </p>
 
-Now it's needed to change the width of the PMOS, as shown below. Please, don't change it in the geometry tab.
+Now it's needed to change the width of the PMOS from 0.15u to 0.3u, as shown below. Please, don't change it in the geometry tab.
 
 <p align="center">
 <img width="453" height="372" alt="image" src="https://github.com/user-attachments/assets/5bb4d62d-6f45-497a-953f-06dcd39fe834" />
@@ -215,3 +215,68 @@ Now the change it's visible.
 <p align="center">
 <img width="453" height="372" alt="image" src="https://github.com/user-attachments/assets/7a04c7b8-50d8-4f88-8b9b-6c6e0fdf7a4a" />
 </p>
+
+
+Select both devices, and align them by using the Align tool located in Edit>Selection>Align.
+
+
+<p align="center">
+<img width="650" height="425" alt="image" src="https://github.com/user-attachments/assets/b0e78114-c803-4fff-9bf6-098aedc74e13" />
+</p>
+
+
+Now run the minimum DRC run check, in order to find the minimum distance of the devices.
+
+
+<p align="center">
+<img width="410" height="305" alt="image" src="https://github.com/user-attachments/assets/10680380-9650-4f18-bb60-15bff695fbe1" />
+</p>
+
+Through this method, we ensure to use the minimum device distance. 
+
+<p align="center">
+<img width="520" height="320" alt="image" src="https://github.com/user-attachments/assets/3faeb5b1-854a-498d-821f-f31d35b3edae" />
+</p>
+
+
+Once it's finished, the remainder errors should be related to the design dimentions, as density and area.
+
+<p align="center">
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/0945d954-60fa-490c-aaf7-ae33cbfd91d7" />
+</p>
+
+Now create the Poly connection.
+
+<p align="center">
+<img width="750" height="410" alt="image" src="https://github.com/user-attachments/assets/3c0d2b51-2cfc-49b6-9f2c-29828eb6236e" />
+</p>
+
+For the remainder connections, just use the M1 metal.
+
+<p align="center">
+<img width="312" height="475" alt="image" src="https://github.com/user-attachments/assets/892ba56a-1c9c-4e18-acb9-addc84535dcb" />
+</p>
+
+Create the pins, follow the rule of Creating a box of MetalX.pin and place a text of the same layer over it.
+
+<p align="center">
+<img width="170" height="132" alt="image" src="https://github.com/user-attachments/assets/e84d2087-7d81-4eb7-a863-336e48cc2195" />
+</p>
+
+For the Poly pin, it's needed to make this shape.
+
+<p align="center">
+<img width="350" height="225" alt="image" src="https://github.com/user-attachments/assets/62077f29-5087-478a-a54c-eeaf154c5f59" />
+</p>
+
+This should be the result.
+
+<p align="center">
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/1aca3b25-d380-42eb-b720-e6dd1e08039a" />
+</p>
+
+The next step consists to build the bulk connection for the devices. For a PMOS a N plus contact is needed to move P carriers, and a P plus contact for the NMOS, in order to move N carriers. With that been said, the PMOS bluk connection is described as follows
+
+
+
+
