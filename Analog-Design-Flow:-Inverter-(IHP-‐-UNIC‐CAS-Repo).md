@@ -203,3 +203,15 @@ Then set the "Levels" up to 2 and press the Techonology Button (T one) to sg13g2
 <p align="center">
 <img width="453" height="372" alt="image" src="https://github.com/user-attachments/assets/4cc6807e-cae0-4613-a340-dd9a1f439667" />
 </p>
+
+Now it's needed to change the width of the PMOS, as shown below. Please, don't change it in the geometry tab.
+
+<p align="center">
+<img width="453" height="372" alt="image" src="https://github.com/user-attachments/assets/5bb4d62d-6f45-497a-953f-06dcd39fe834" />
+</p>
+
+Now the change it's visible.
+
+<p align="center">
+<img width="453" height="372" alt="image" src="https://github.com/user-attachments/assets/7a04c7b8-50d8-4f88-8b9b-6c6e0fdf7a4a" />
+</p>
