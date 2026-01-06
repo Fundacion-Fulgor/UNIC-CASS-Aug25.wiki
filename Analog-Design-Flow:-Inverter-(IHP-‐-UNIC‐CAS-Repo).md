@@ -300,6 +300,8 @@ Once it's setup, click here and run.
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/fa3b9639-b361-4847-82e2-64bb25e7b10e" />
 </p>
 
+If the design is correct, the tool will return match. Ultimately run DRC again then fix remainder errors.
+
 <p align="center">
 <img width="850" height="475" alt="image" src="https://github.com/user-attachments/assets/b66ecb16-18c1-49d4-8061-8f0610144f69" />
 </p>
