@@ -68,7 +68,7 @@ For device inserting, press _"Ctrl"+"i"_ to open the _Insert Symbol_ Tool. Go to
 Then add the **wires** with "_w_" and the **iopins** (input/output) from the "_/../xschem_library/devices/iopin.sym_" to create an **Inverter**:
 
 <p align="center">
-<img width="307" height="370" alt="image" src="https://github.com/user-attachments/assets/e83b24c8-b0a1-4b2b-9ee0-bb9bec429f4f" />
+<img width="394" height="439" alt="image" src="https://github.com/user-attachments/assets/04b91006-ab8a-4f48-9f0c-9fd94d248d9c" />
 </p>
 
 Then we need an schematic symbol for the inverter: Go to Symbol Tab/ Make Symbol From Schematic. This creates an .sym with the same .sch name: "inverter.sym" and within the same folder. Then Open it with a new tab:
@@ -80,7 +80,7 @@ Then we need an schematic symbol for the inverter: Go to Symbol Tab/ Make Symbol
 Use "G" and "Alt+G" to play with the resolution. Modificate the symbol in the way you like:
 
 <p align="center">
-<img width="317" height="214" alt="image" src="https://github.com/user-attachments/assets/32058faa-db6d-4528-9aab-4bc6175fd3af" />
+<img width="415" height="245" alt="image" src="https://github.com/user-attachments/assets/67478485-9431-4a7e-a537-4ab98d4b4d2d" />
 </p>
 
 Save it. We are ready for testbench creation.
@@ -305,3 +305,9 @@ If the design is correct, the tool will return match. Ultimately run DRC again t
 <p align="center">
 <img width="850" height="475" alt="image" src="https://github.com/user-attachments/assets/b66ecb16-18c1-49d4-8061-8f0610144f69" />
 </p>
+
+The next step is save the .gds and go to Magix to perform the parasitic extraction. 
+
+
+# Magic
+
