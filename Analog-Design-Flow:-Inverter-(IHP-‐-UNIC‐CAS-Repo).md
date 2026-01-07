@@ -311,3 +311,32 @@ The next step is save the .gds and go to Magix to perform the parasitic extracti
 
 # Magic
 
+Run the `Magic` with the technology file from `IHP-SG13G2` in the same folder with `inverter.gds`
+
+```sh
+magic -rcfile ~/unic-cass/IHP-Open-PDK/ihp-sg13g2/libs.tech/magic/ihp-sg13g2.magicrc
+```
+
+In the Magic console, put the following line to perform the parasitic extraction: 
+
+- Run the following commands in the `Magic` shell
+
+```tcl
+gds read inverter.gds
+load inverter
+cellname rename inverter inverter_h
+flatten inverter
+load inverter
+select top cell
+extract do local
+extract all
+ext2sim labels on
+ext2sim
+extresist tolerance 10
+extresist
+ext2spice lvs
+ext2spice cthresh 0
+ext2spice extresist on
+ext2spice
+```
+
