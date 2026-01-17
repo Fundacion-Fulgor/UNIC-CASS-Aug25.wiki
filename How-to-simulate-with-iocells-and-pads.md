@@ -9,7 +9,7 @@ First, clonate the following repository in your _/design_ folder:
 
 Once it is cloned, to load the IOCELLS, open in the linux terminal the next folder:  
    ```bash
-   /foss/designs/IHP-Open-PDK/ihp-sg13g2/libs.ref/sg13g2_io/xschem 
+   /foss/designs/IHP-Open-PDK/ihp-sg13g2/libs.ref/sg13g2_io/xschem      xschem &
    ``` 
 
 Then, Open the Xschem Tool and open the "Power_IO.sch" example in _\IHP-Open-PDK\ihp-sg13g2\libs.tech\xschem\sg13g2_io_tests_:
