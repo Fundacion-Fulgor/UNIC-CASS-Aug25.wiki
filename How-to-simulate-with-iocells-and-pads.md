@@ -12,7 +12,7 @@ Once it is cloned, to load the IOCELLS, open in the linux terminal the next fold
    /foss/designs/IHP-Open-PDK/ihp-sg13g2/libs.ref/sg13g2_io/xschem 
    ``` 
 
-Then, Open the Xschem Tool and open the "Power_IO.sch" example:
+Then, Open the Xschem Tool and open the "Power_IO.sch" example in _\IHP-Open-PDK\ihp-sg13g2\libs.tech\xschem\sg13g2_io_tests_:
 
 <p align="center">
 <img width="684" height="398" alt="image" src="https://github.com/user-attachments/assets/6663c377-c904-4dd5-888c-f6d6efbd5eed" />
