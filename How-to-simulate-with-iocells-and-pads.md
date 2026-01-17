@@ -25,13 +25,16 @@ Then Run It! You can put your design inside the padring, in a custom way!
 <img width="851" height="434" alt="image" src="https://github.com/user-attachments/assets/8b749c6f-e2e8-4667-98b2-f39fb8ecef47" />
 </p>
  
+All of the IOCELLS are in the following folder:  _\IHP-Open-PDK\ihp-sg13g2\libs.ref\sg13g2_io\xschem_
+
 
 If you want to modelate the IOCELLS you can use the following templates: 
 
- ```bash
-https://github.com/leonardovazquez/UNIC-CASS/tree/main/io%20testbenchs
-   ``` 
-For exmaple, to simulate the IOcells behavior: 
+
+[Io testbenchs](https://github.com/leonardovazquez/UNIC-CASS/tree/main/io%20testbenchs)
+
+
+For exmaple, to simulate the IOcells behavior (tb_sg13g2_io.sch): 
 
 
 <p align="center">
