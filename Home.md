@@ -9,9 +9,9 @@ In this repo you can find info about courses and data related to integrated circ
 
 ### UNIC-CAS Tutorials
 * [Main Page](https://github.com/unic-cass/unic-cass.github.io/blob/main/training)
-* [Xscheme and NGSpice](https://github.com/unic-cass/unic-cass.github.io/blob/main/training/3.1-Xscheme_and_NGSpice_demo.md)
+* [Xschem and NGSpice](https://github.com/unic-cass/unic-cass.github.io/blob/main/training/3.1-Xschem_and_NGSpice_demo.md)
 * [Spice Simulation](https://github.com/unic-cass/unic-cass.github.io/blob/main/training/3.2-Spice_Simulation.md)
-* [Inverter Schematic and Simulation in Xscheme](https://github.com/unic-cass/unic-cass.github.io/blob/main/training/3.3-Inverter_Schematic_and_Simulation_in_Xschem.md)
+* [Inverter Schematic and Simulation in Xschem](https://github.com/unic-cass/unic-cass.github.io/blob/main/training/3.3-Inverter_Schematic_and_Simulation_in_Xschem.md)
 * [Symbol in Xschem](https://github.com/unic-cass/unic-cass.github.io/blob/main/training/3.4-Inverter_Subcircuit_and_Symbol_in_Xschem.md)
 * [Layout an Inverter](https://github.com/unic-cass/unic-cass.github.io/blob/main/training/3.5-Layout_Inverter_with_KLayout.md)
 * [Parasitic Extraction with Magic](https://github.com/unic-cass/unic-cass.github.io/blob/main/training/3.6-Parasitic_Extraction_with_Magic.md)
