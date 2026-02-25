@@ -22,8 +22,8 @@ In this repo you can find info about courses and data related to integrated circ
 * [How to install the Open-Source Tools](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/3.-How-to-install)
 * [Full Inverter Design Flow](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/Analog-Design-Flow:-Inverter-(IHP-%E2%80%90-UNIC%E2%80%90CAS-Repo))
 * [How to simulate with iocells and pads](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/How-to-simulate-with-iocells-and-pads)
-* [Hierarchical digital design KLayout Tutorial](https://drive.google.com/file/d/1_TKbPdFL9ULUQ9Lo28djyiCXCrheVqrj/view?t=1)
-* [Hierarchical analog design KLayout Tutorial](https://drive.google.com/drive/folders/15LD2yf8bLe1T6AvxfO7QaWDzZZQybK7m)
+* [Hierarchical digital design KLayout Q&A](https://drive.google.com/file/d/1_TKbPdFL9ULUQ9Lo28djyiCXCrheVqrj/view?t=1)
+* [Hierarchical analog design KLayout Q&A](https://drive.google.com/drive/folders/15LD2yf8bLe1T6AvxfO7QaWDzZZQybK7m)
 
 ### Workshops & Seminars
 4. [Workshop "Open Source IC Design (Analog Flow) - Jorge Marín  UCU/PUCV - Montevideo, Uruguay - Jul 2025" (by Leonardo Vazquez & Martín Doric)](https://github.com/Fundacion-Fulgor/UNIC-CASS-Aug25/wiki/4.-Workshop-UCU-2025)
